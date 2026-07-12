@@ -1,0 +1,111 @@
+body {
+  background-image: linear-gradient(
+    #86cb92,
+    #71b48d,
+    #404e7c,
+    #251f47,
+    #260f26
+  );
+  text-align: center;
+  font-family: Georgia, serif;
+}
+
+section {
+  box-shadow: 0 0 5px black;
+  transition: transform 0.3s ease-in;
+  max-width: 800px;
+  margin: 0px auto;
+  padding: 50px;
+  width: 100%;
+}
+
+section:hover {
+  /*   transform: scale(1.1); */
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1590268878495-2dca8f550d94?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODIxNTU4MzB8&ixlib=rb-4.1.0&q=85");
+  background-size: cover;
+  background-position: fixed;
+  height: 400px;
+  /*   border-radius: 10px; */
+}
+
+.title,
+.expectations {
+  /*   display: inline-block; */
+  background-color: red;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-shadow: 0 0 2px blue;
+  color: white;
+}
+
+.title {
+  margin-top: 100px;
+}
+
+.activities-section {
+  background-image: linear-gradient(30deg, blue, white, red);
+}
+
+.activities-title {
+  margin-bottom: 50px;
+}
+
+.activities-container {
+  display: flex;
+  justify-content: space-around;
+  /*   border-radius: 10px; */
+  /*   text-shadow: 0 0 1px black; */
+}
+
+.activities {
+  font-weight: bold;
+}
+
+.activity-img {
+  border-radius: 10px;
+  height: 150px;
+  transition: transform 0.3s ease-in;
+}
+
+.activity-img:hover {
+  transform: scale(1.5);
+}
+
+.guide-section {
+  background-image: linear-gradient(blue, white, red);
+  /*   border-radius: 10px; */
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  display: flex;
+  justify-content: space-around;
+  border-radius: 10px;
+  border-top: 5px solid red;
+  border-bottom: 5px solid blue;
+  transition: transform 0.3s ease-in;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.profile-pic {
+  border-radius: 5px;
+}
+
+.profile-info {
+  margin: 25px;
+  color: linear-gradient;
+}
+
+.about-me {
+  font-style: italic;
+}
